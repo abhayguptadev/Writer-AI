@@ -1,110 +1,112 @@
-# Writter AI
+# ✍️ Writter AI
 
-**A modern Windows workspace for AI-powered writing, coding, and Markdown editing.**
+AI-powered Windows desktop application for writing, coding, and working with Markdown.
 
-Writter AI brings writing tools, AI assistance, code editing, Markdown preview, and an integrated terminal together in one desktop application. Whether you're drafting content, improving text, working on code, or previewing Markdown documents, Writter AI helps you stay focused in a single workspace.
+**Writter AI** brings an AI Writing Assistant, AI Coding Assistant, coding workspace, Markdown editor, PDF tools, and an integrated terminal into one desktop application.
 
-<p align="center">
-  <a href="https://apps.microsoft.com/store/detail/9MX03VQHVX49?cid=DevShareMWAPCS">
-    <strong>Download Writter AI from Microsoft Store</strong>
-  </a>
-</p>
+## 🚀 Download Application
 
-## What makes Writter AI useful?
+**Microsoft Store:**
+https://apps.microsoft.com/store/detail/9MX03VQHVX49?cid=DevShareMWAPCS
 
-Writter AI puts **coding and AI assistance at the heart of the experience**, while also providing a practical environment for everyday writing and document work.
+## ✨ Features
 
-## Features
+### AI Features
 
-### AI Writing Assistant
-
-Use AI to help you write, refine, and improve your content.
-
-- Get AI assistance while working on written content.
-- Improve wording, clarity, and readability.
-- Generate ideas and help develop drafts.
-- Work with AI from within your desktop workspace.
-- Configure your AI API key in the app's AI settings.
-
-### AI Coding Assistant
-
-Get AI support while working on programming tasks.
-
-- Use AI for coding-related assistance.
-- Get help understanding code and solving programming problems.
-- Ask for help with implementation ideas and code improvements.
-- Keep your coding workflow and AI assistance in one desktop environment.
+* AI Writing Assistant for drafting and improving written content
+* AI Coding Assistant for programming-related help
+* Get help with understanding code and solving coding problems
+* Configure an AI API key from the application
+* Use AI assistance alongside your writing and coding workflow
 
 ### Coding Workspace
 
-A dedicated space for working with code.
+* Dedicated workspace for writing and editing code
+* Integrated terminal for command-line tasks
+* Work on code and use AI assistance in the same application
+* Keep your development workflow organized in one place
 
-- Write and edit code in the coding workspace.
-- Work alongside AI assistance.
-- Use the integrated terminal for command-line tasks.
-- Keep your development workflow inside the application.
+### Markdown Editor
 
-### Markdown Editor and Live Preview
+* Create and edit Markdown documents
+* Preview formatted Markdown
+* Live preview while editing
+* Focused environment for writing technical documentation and notes
 
-Write Markdown and see how your document will look.
+### PDF Tools
 
-- Create and edit Markdown content.
-- Preview formatted Markdown.
-- Use live preview while editing.
-- Work with Markdown documents in a focused writing environment.
+* Import PDF documents
+* Export supported content to PDF
+* Use document tools as part of your writing workflow
 
-### PDF Import and Export
+### Editor Personalization
 
-Work with PDF documents as part of your writing workflow.
+* Change the editor font
+* Minimal interface focused on writing and development
+* Separate workflows for AI, writing, Markdown, and coding
 
-- Import PDF documents.
-- Export supported content to PDF.
-- Keep document preparation and writing tools together.
+## 🔄 Application Workflow
 
-### Integrated Terminal
+Writter AI brings its main tools together in a single desktop workflow.
 
-Access command-line workflows without leaving the coding workspace.
+```text
+                  Writter AI
+                      |
+        +-------------+-------------+
+        |             |             |
+   AI Assistant   Markdown       Coding
+        |          Editor       Workspace
+        |             |             |
+   +----+----+    Live Preview   Code Editor
+   |         |                    |
+ Writing  Coding              Terminal
+ Assistant Assistant
+        |
+   AI API Configuration
 
-- Run terminal commands from inside the app.
-- Use the terminal alongside your coding work.
-- Keep code editing and command-line tasks in one place.
+             PDF Tools
+          Import / Export
+```
 
-### Personalization
+## 🧠 AI Configuration
 
-Adjust the writing environment to your preference.
+AI features require an API key configured inside the application.
 
-- Change the editor font.
-- Use a clean, minimal desktop interface.
-- Switch between writing, AI, Markdown, and coding workflows.
+1. Open Writter AI.
+2. Go to the AI settings.
+3. Enter your AI API key.
+4. Save the configuration.
+5. Start using the AI Writing or AI Coding Assistant.
 
-## Getting Started
+Provider availability, API usage limits, and charges depend on the AI service configured by the user.
 
-1. Download and install Writter AI from the Microsoft Store.
-2. Open the application.
-3. Open the AI settings and configure your AI API key to use AI features.
-4. Start writing, editing Markdown, or working in the coding workspace.
+## 💻 Getting Started
 
-> AI features may require a separately configured API key. Any provider-specific requirements or usage charges depend on the AI service you configure.
+1. Open the [Writter AI Microsoft Store page](https://apps.microsoft.com/store/detail/9MX03VQHVX49?cid=DevShareMWAPCS).
+2. Install the application on your Windows device.
+3. Launch Writter AI.
+4. Configure an API key if you want to use AI features.
+5. Choose a workspace and start working.
 
-## Download
+## 🛠️ Platform
 
-Get Writter AI from the Microsoft Store:
+* **Application:** Windows Desktop
+* **Distribution:** Microsoft Store
+* **AI Integration:** API key configuration
+* **Tools:** AI writing, AI coding, Markdown editing, PDF import/export, and integrated terminal
 
-**[Download Writter AI](https://apps.microsoft.com/store/detail/9MX03VQHVX49?cid=DevShareMWAPCS)**
+## 📌 Project Status
 
-## About the Developer
+**Released**
 
-Writter AI is developed by **Abhay Gupta**, an independent developer focused on building useful applications and practical software experiences.
+Writter AI is available on the Microsoft Store. The application brings writing, AI assistance, coding, Markdown editing, and document tools into one Windows workspace.
 
-- **Developer:** Abhay Gupta
-- **Brand:** Abhay Gupta Developer
-- **GitHub:** [@abhayguptadev](https://github.com/abhayguptadev)
-- **Microsoft Store:** [Writter AI](https://apps.microsoft.com/store/detail/9MX03VQHVX49?cid=DevShareMWAPCS)
+## 👨‍💻 Developer
 
----
+**Abhay Gupta**
 
-<p align="center">
-  <strong>Writter AI — Write smarter. Code better. Build more.</strong>
-  <br />
-  Made with care by Abhay Gupta.
-</p>
+Full-Stack App Developer
+
+* **GitHub:** https://github.com/abhayguptadev
+* **Portfolio:** https://abhayguptadev.com
+* **Microsoft Store:** https://apps.microsoft.com/store/detail/9MX03VQHVX49?cid=DevShareMWAPCS
