@@ -1,4 +1,4 @@
-# ✍️ Writter AI — AI Writing Assistant & AI Code Editor for Windows
+# ✍️ Writer AI — AI Writing Assistant & AI Code Editor for Windows
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows desktop app">
@@ -24,11 +24,11 @@
 
 ---
 
-## 📖 About Writter AI
+## 📖 About Writer AI
 
-**Writter AI** is an AI-powered Windows desktop application that combines an **AI Writing Assistant**, **AI Coding Assistant**, code editor workspace, **Markdown editor with live preview**, PDF import/export tools, and an integrated terminal.
+**Writer AI** is an AI-powered Windows desktop application that combines an **AI Writing Assistant**, **AI Coding Assistant**, code editor workspace, **Markdown editor with live preview**, PDF import/export tools, and an integrated terminal.
 
-Use Writter AI as a writing assistant for drafting and improving content, a coding assistant for programming help, or a focused Markdown workspace for notes and technical documentation. Its goal is to bring everyday writing and development tasks into one convenient Windows productivity application.
+Use Writer AI as a writing assistant for drafting and improving content, a coding assistant for programming help, or a focused Markdown workspace for notes and technical documentation. Its goal is to bring everyday writing and development tasks into one convenient Windows productivity application.
 
 If you are looking for an **AI writing app for Windows**, an **AI coding assistant desktop app**, or a **Markdown editor with AI assistance**, Writter AI brings these workflows together in one place. AI functionality is configured using an API key from within the application.
 
@@ -69,10 +69,10 @@ If you are looking for an **AI writing app for Windows**, an **AI coding assista
 
 ## 🧩 Application Workflow
 
-Writter AI brings its primary tools together in one desktop workspace.
+Writer AI brings its primary tools together in one desktop workspace.
 
 ```text
-                         Writter AI
+                         Writer AI
                              |
           +------------------+------------------+
           |                  |                  |
@@ -109,16 +109,16 @@ Writter AI brings its primary tools together in one desktop workspace.
 
 ### Installation
 
-1. Open the [Writter AI Microsoft Store page](https://apps.microsoft.com/store/detail/9MX03VQHVX49?cid=DevShareMWAPCS).
+1. Open the [Writer AI Microsoft Store page](https://apps.microsoft.com/store/detail/9MX03VQHVX49?cid=DevShareMWAPCS).
 2. Install the application on your Windows device.
-3. Launch **Writter AI**.
+3. Launch **Writer AI**.
 4. Open the AI configuration/settings screen.
 5. Enter and save your AI API key to enable AI assistance.
 6. Choose the writing, Markdown, or coding workspace and get started.
 
 > **Note:** AI provider availability, API usage limits, and any associated charges depend on the service configured by the user. Keep your API key private.
 
-## 🎯 Who Can Use Writter AI?
+## 🎯 Who Can Use Writer AI?
 
 - **Students:** Draft assignments, prepare notes, and get help with programming tasks.
 - **Developers:** Edit code, use an integrated terminal, and get AI coding assistance.
@@ -128,19 +128,19 @@ Writter AI brings its primary tools together in one desktop workspace.
 
 ## ❓ Frequently Asked Questions
 
-### Is Writter AI available for Windows?
+### Is Writer AI available for Windows?
 
-Yes. Writter AI is distributed through the Microsoft Store for supported Windows devices.
+Yes. Writer AI is distributed through the Microsoft Store for supported Windows devices.
 
-### Does Writter AI include an AI writing assistant?
+### Does Writer AI include an AI writing assistant?
 
 Yes. It includes an AI Writing Assistant for help with drafting and improving written content.
 
-### Can I use Writter AI for programming?
+### Can I use Writer AI for programming?
 
 Yes. The application includes an AI Coding Assistant, a coding workspace, and an integrated terminal.
 
-### Does Writter AI support Markdown?
+### Does Writer AI support Markdown?
 
 Yes. You can create and edit Markdown documents and use the preview/live preview workflow.
 
@@ -148,7 +148,7 @@ Yes. You can create and edit Markdown documents and use the preview/live preview
 
 Yes. Configure an API key inside the application to use its AI assistance. Provider terms, usage limits, and charges depend on the service you configure.
 
-## 📥 Download Writter AI
+## 📥 Download Writer AI
 
 <p align="center">
   <a href="https://apps.microsoft.com/store/detail/9MX03VQHVX49?cid=DevShareMWAPCS">
@@ -157,7 +157,7 @@ Yes. Configure an API key inside the application to use its AI assistance. Provi
 </p>
 
 <p align="center">
-  <strong>Install Writter AI on Windows from the Microsoft Store.</strong>
+  <strong>Install Writer AI on Windows from the Microsoft Store.</strong>
 </p>
 
 ## 🤝 Contributing
@@ -170,9 +170,6 @@ Suggestions, bug reports, and ideas are welcome.
 
 Please keep contributions focused and relevant to the project.
 
-## 📄 License
-
-No license file is currently specified in this repository. Unless a license is added, the project remains subject to its default copyright protections. Please contact the author before reusing, modifying, or redistributing the project.
 
 ## 👨‍💻 Author
 
@@ -186,7 +183,7 @@ No license file is currently specified in this repository. Unless a license is a
 ---
 
 <p align="center">
-  If Writter AI is useful to you, please consider giving this repository a ⭐. Your support helps more developers and users discover the project.
+  If Writer AI is useful to you, please consider giving this repository a ⭐. Your support helps more developers and users discover the project.
 </p>
 
 <p align="center">
