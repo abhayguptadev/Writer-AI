@@ -30,7 +30,7 @@
 
 Use Writer AI as a writing assistant for drafting and improving content, a coding assistant for programming help, or a focused Markdown workspace for notes and technical documentation. Its goal is to bring everyday writing and development tasks into one convenient Windows productivity application.
 
-If you are looking for an **AI writing app for Windows**, an **AI coding assistant desktop app**, or a **Markdown editor with AI assistance**, Writter AI brings these workflows together in one place. AI functionality is configured using an API key from within the application.
+If you are looking for an **AI writing app for Windows**, an **AI coding assistant desktop app**, or a **Markdown editor with AI assistance**, Writer AI brings these workflows together in one place. AI functionality is configured using an API key from within the application.
 
 ## ✨ Features
 
@@ -152,7 +152,7 @@ Yes. Configure an API key inside the application to use its AI assistance. Provi
 
 <p align="center">
   <a href="https://apps.microsoft.com/store/detail/9MX03VQHVX49?cid=DevShareMWAPCS">
-    <img src="https://img.shields.io/badge/Download_on_Microsoft_Store-0078D4?style=for-the-badge&logo=microsoftstore&logoColor=white" alt="Download Writter AI on Microsoft Store">
+    <img src="https://img.shields.io/badge/Download_on_Microsoft_Store-0078D4?style=for-the-badge&logo=microsoftstore&logoColor=white" alt="Download Writer AI on Microsoft Store">
   </a>
 </p>
 
@@ -178,7 +178,7 @@ Please keep contributions focused and relevant to the project.
 - **GitHub:** [@abhayguptadev](https://github.com/abhayguptadev)
 - **Portfolio:** [abhayguptadev.com](https://abhayguptadev.com)
 - **LinkedIn:** [abhayguptadev](https://www.linkedin.com/in/abhayguptadev)
-- **Microsoft Store:** [Writter AI](https://apps.microsoft.com/store/detail/9MX03VQHVX49?cid=DevShareMWAPCS)
+- **Microsoft Store:** [Writer AI](https://apps.microsoft.com/store/detail/9MX03VQHVX49?cid=DevShareMWAPCS)
 
 ---
 
