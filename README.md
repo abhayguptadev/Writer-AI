@@ -178,6 +178,7 @@ Please keep contributions focused and relevant to the project.
 - **GitHub:** [@abhayguptadev](https://github.com/abhayguptadev)
 - **Portfolio:** [abhayguptadev.com](https://abhayguptadev.com)
 - **LinkedIn:** [abhayguptadev](https://www.linkedin.com/in/abhayguptadev)
+- **Writer AI** [Writer AI](https://sites.google.com/view/writer-ai-abhayguptadev/home)
 - **Microsoft Store:** [Writer AI](https://apps.microsoft.com/store/detail/9MX03VQHVX49?cid=DevShareMWAPCS)
 
 ---
